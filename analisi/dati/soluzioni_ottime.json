@@ -1,0 +1,165 @@
+{
+  "identificazione": {
+    "studente": "Simone Efrem Ferrara",
+    "matricola": "0312300147",
+    "impresa": "Panificio Larovere S.r.l.",
+    "deposito": "Cusano Milanino",
+    "clienti": [
+      {
+        "id": "C1",
+        "comune": "Sesto San Giovanni",
+        "domanda_kg": 140
+      },
+      {
+        "id": "C2",
+        "comune": "Cinisello Balsamo",
+        "domanda_kg": 180
+      },
+      {
+        "id": "C3",
+        "comune": "Bresso",
+        "domanda_kg": 130
+      },
+      {
+        "id": "C4",
+        "comune": "Cormano",
+        "domanda_kg": 170
+      },
+      {
+        "id": "C5",
+        "comune": "Paderno Dugnano",
+        "domanda_kg": 160
+      }
+    ],
+    "domanda_totale_kg": 780
+  },
+  "obiettivo": "distanza stradale complessiva minima (matrice direzionale Fase 1)",
+  "origine_dati": "dati/istanza_ferrara.json; fonti per i 30 archi in dati/fonti_distanze_direzionali.csv",
+  "parametri_operativi": {
+    "velocita_media_km_h": 26.0,
+    "minuti_scarico_per_cliente": 12,
+    "minuti_carico_deposito_per_veicolo": 20,
+    "mezzo_trasporto": "furgoni commerciali per alimenti confezionati",
+    "valuta": "EUR",
+    "iva": "esclusa",
+    "pedaggi": "esclusi, non previsti nel modello base",
+    "costo_chilometrico": "include carburante, manutenzione e usura: ipotesi del caso",
+    "giornata_tipo": "un giro mattutino; ogni mezzo inizia e termina al deposito"
+  },
+  "scenario_A": {
+    "veicoli": 1,
+    "capacita_per_veicolo_kg": 900,
+    "percorsi": [
+      {
+        "nodi": [
+          "D0",
+          "C2",
+          "C1",
+          "C3",
+          "C4",
+          "C5",
+          "D0"
+        ],
+        "comuni": [
+          "Cusano Milanino",
+          "Cinisello Balsamo",
+          "Sesto San Giovanni",
+          "Bresso",
+          "Cormano",
+          "Paderno Dugnano",
+          "Cusano Milanino"
+        ],
+        "numero_clienti": 5,
+        "kg_consegnati": 780,
+        "km": 21.3,
+        "ore_impegnate_inclusi_carico_e_scarico": 2.15256,
+        "minuti_impegnati": 129.15
+      }
+    ],
+    "km_totali": 21.3,
+    "ore_autista_somma": 2.15256,
+    "ore_fino_ultima_consegna_e_rientro": 2.15256,
+    "costi_base": {
+      "noleggio_euro": 105.0,
+      "chilometrico_euro": 14.7,
+      "autisti_euro": 39.61,
+      "totale_euro": 159.3,
+      "totale_non_arrotondato_euro": "159.3041794871794871794871795",
+      "formula": "noleggio per veicolo x numero veicoli + costo/km x km totali + costo/h x ore-autista sommate"
+    }
+  },
+  "scenario_B": {
+    "veicoli": 2,
+    "capacita_per_veicolo_kg": 450,
+    "percorsi": [
+      {
+        "nodi": [
+          "D0",
+          "C2",
+          "C1",
+          "C3",
+          "D0"
+        ],
+        "comuni": [
+          "Cusano Milanino",
+          "Cinisello Balsamo",
+          "Sesto San Giovanni",
+          "Bresso",
+          "Cusano Milanino"
+        ],
+        "numero_clienti": 3,
+        "kg_consegnati": 450,
+        "km": 12.5,
+        "ore_impegnate_inclusi_carico_e_scarico": 1.4141,
+        "minuti_impegnati": 84.85
+      },
+      {
+        "nodi": [
+          "D0",
+          "C4",
+          "C5",
+          "D0"
+        ],
+        "comuni": [
+          "Cusano Milanino",
+          "Cormano",
+          "Paderno Dugnano",
+          "Cusano Milanino"
+        ],
+        "numero_clienti": 2,
+        "kg_consegnati": 330,
+        "km": 9.8,
+        "ore_impegnate_inclusi_carico_e_scarico": 1.11026,
+        "minuti_impegnati": 66.62
+      }
+    ],
+    "km_totali": 22.3,
+    "ore_autista_somma": 2.52436,
+    "ore_fino_ultima_consegna_e_rientro": 1.4141,
+    "costi_base": {
+      "noleggio_euro": 116.0,
+      "chilometrico_euro": 11.6,
+      "autisti_euro": 46.45,
+      "totale_euro": 174.04,
+      "totale_non_arrotondato_euro": "174.0442051282051282051282051",
+      "formula": "noleggio per veicolo x numero veicoli + costo/km x km totali + costo/h x ore-autista sommate"
+    }
+  },
+  "confronto": {
+    "differenza_km_B_meno_A": 1.0,
+    "differenza_costo_B_meno_A_euro": 14.74,
+    "risparmio_ore_makespan_B_vs_A": 0.73846,
+    "nota": "Ore-autista sommate per il costo; tempo del giro piu lungo per la fine delle operazioni con due furgoni in parallelo."
+  },
+  "enumerazione": {
+    "numero_clienti": 5,
+    "permutazioni_valutate_scenario_A": 120,
+    "partizioni_non_vuote_non_equivalenti_scenario_B": 15,
+    "partizioni_ammissibili_scenario_B": 3,
+    "coppie_di_rotte_valutate_scenario_B": 36,
+    "duplicazioni_per_scambio_veicoli_eliminate": true,
+    "criterio": "minimizzazione della distanza stradale complessiva su matrice direzionale",
+    "tie_break": "ordinamento lessicografico degli ID dei clienti a pari distanza"
+  },
+  "precisazione": "Distanze stradali tra centri urbani prese dalle fonti documentate della Fase 1; parametri economici e operativi riferiti al caso aziendale simulato."
+}

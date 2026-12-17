@@ -1,0 +1,56 @@
+{
+  "studente": "Simone Efrem Ferrara",
+  "matricola": "0312300147",
+  "impresa": "Panificio Larovere S.r.l.",
+  "modello": "C = n × F + c_km × km totali + c_h × somma ore-autista",
+  "scenario_A": {
+    "veicoli": 1,
+    "km_totali": 21.3,
+    "ore_autista_somma": 2.1525641025641025,
+    "ore_completamento": 2.1525641025641025,
+    "minuti_completamento": 129.15384615384616,
+    "minuti_percorrenza": 49.15384615384615,
+    "noleggio_euro": 105.0,
+    "chilometrico_euro": 14.7,
+    "autisti_euro": 39.61,
+    "totale_euro": 159.3,
+    "totale_preciso_euro": "159.3041794871794871794871795",
+    "noleggio_euro_veicolo_giorno": 105.0,
+    "tariffa_euro_km": 0.69,
+    "tariffa_euro_ora": 18.4
+  },
+  "scenario_B": {
+    "veicoli": 2,
+    "km_totali": 22.3,
+    "ore_autista_somma": 2.5243589743589743,
+    "ore_completamento": 1.4141025641025642,
+    "minuti_completamento": 84.84615384615384,
+    "minuti_percorrenza": 51.46153846153846,
+    "noleggio_euro": 116.0,
+    "chilometrico_euro": 11.6,
+    "autisti_euro": 46.45,
+    "totale_euro": 174.04,
+    "totale_preciso_euro": "174.0442051282051282051282051",
+    "noleggio_euro_veicolo_giorno": 58.0,
+    "tariffa_euro_km": 0.52,
+    "tariffa_euro_ora": 18.4
+  },
+  "confronto": {
+    "differenza_B_meno_A_euro": 14.74,
+    "differenza_B_meno_A_precisa_euro": "14.7400256410256410256410256",
+    "differenza_km_B_meno_A": 1.0,
+    "risparmio_minuti_completamento_B": 44.30769230769231,
+    "sovraccosto_B_per_minuto_risparmiato": 0.33
+  },
+  "soglie": {
+    "costo_km_A_pareggio_euro_km": "1.382019983146743710123991813",
+    "noleggio_B_pareggio_euro_veicolo_giorno": "50.6299871794871794871794872",
+    "noleggio_A_pareggio_euro_giorno": "119.7400256410256410256410256"
+  },
+  "variabili_sensibilita": {
+    "costo_km_A": "0,40-1,80 €/km a incrementi di 0,05",
+    "noleggio_B": "35-75 €/veicolo/giorno a incrementi di 1",
+    "altre_voci": "ferme ai valori base"
+  },
+  "nota": "Tratte stradali comunali Rome2Rio (modalità taxi) usate in modo uniforme; cinque consegne e tariffe sono ipotesi applicative, non dati commerciali del Panificio Larovere. IVA esclusa."
+}

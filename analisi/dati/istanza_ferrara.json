@@ -1,0 +1,220 @@
+{
+  "schema_version": "2.0.0",
+  "data_rilevazione": "2026-12-12",
+  "titolo": "Pianificazione di una distribuzione locale: caso applicativo Panificio Larovere S.r.l.",
+  "studente": {
+    "nome": "Simone Efrem",
+    "cognome": "Ferrara",
+    "matricola": "0312300147",
+    "residenza_comune": "Sesto San Giovanni",
+    "provincia": "MI"
+  },
+  "universita": {
+    "ateneo": "Università Telematica Pegaso",
+    "corso": "Informatica per le Aziende Digitali (L-31)",
+    "tema_numero": 1,
+    "tema_titolo": "La digitalizzazione dell’impresa",
+    "traccia_numero": 23,
+    "traccia_titolo": "Sviluppo di un codice Python per la pianificazione e il confronto economico dei percorsi di consegna di un’impresa agroalimentare"
+  },
+  "azienda": {
+    "denominazione": "Panificio Larovere S.r.l.",
+    "natura": "impresa reale; dati di domanda e commesse del caso applicativo ipotetici",
+    "sede": "Via Giuseppe Zucchi 39/G, int. 21, 20095 Cusano Milanino (MI)",
+    "sito": "https://www.panificiolarovere.it/",
+    "settore": "Produzione e fornitura professionale di pane, focacce e prodotti da forno freschi e surgelati",
+    "clienti": "Categorie dichiarate dall’impresa: bar, ristoranti, hotel, catering, piccoli supermercati e negozi alimentari; i cinque ordini del modello non sono commesse aziendali reali",
+    "unita_domanda": "kg per giornata-tipo simulata; capacità e tariffe ipotetiche",
+    "fonti": [
+      "https://www.panificiolarovere.it/",
+      "https://www.panificiolarovere.it/clienti/",
+      "https://www.panificiolarovere.it/prodotti/",
+      "https://www.panificiolarovere.it/il-laboratorio/",
+      "https://www.panificiolarovere.it/contatti/"
+    ]
+  },
+  "nodi": [
+    {
+      "id": "D0",
+      "comune": "Cusano Milanino",
+      "provincia": "MI",
+      "tipologia": "Deposito",
+      "kg": 0,
+      "descrizione": "Punto territoriale di partenza associato alla sede reale del laboratorio; distanza misurata fra comuni.",
+      "riferimento": "Nodo di comune: distanza stradale fra località pubblicata dal medesimo servizio; non distanza fra numeri civici effettivi",
+      "indirizzo_azienda": "Via Giuseppe Zucchi 39/G, int. 21, Cusano Milanino"
+    },
+    {
+      "id": "C1",
+      "comune": "Sesto San Giovanni",
+      "provincia": "MI",
+      "tipologia": "Cliente del caso applicativo",
+      "kg": 140,
+      "descrizione": "Destinazione di uno scenario di fornitura professionale, senza attribuzione a cliente reale.",
+      "riferimento": "Nodo di comune: distanza stradale fra località pubblicata dal medesimo servizio; non distanza fra numeri civici effettivi",
+      "indirizzo_azienda": null
+    },
+    {
+      "id": "C2",
+      "comune": "Cinisello Balsamo",
+      "provincia": "MI",
+      "tipologia": "Cliente del caso applicativo",
+      "kg": 180,
+      "descrizione": "Destinazione potenziale di una rivendita alimentare, non commessa reale.",
+      "riferimento": "Nodo di comune: distanza stradale fra località pubblicata dal medesimo servizio; non distanza fra numeri civici effettivi",
+      "indirizzo_azienda": null
+    },
+    {
+      "id": "C3",
+      "comune": "Bresso",
+      "provincia": "MI",
+      "tipologia": "Cliente del caso applicativo",
+      "kg": 130,
+      "descrizione": "Destinazione ipotetica del canale bar/ristorazione.",
+      "riferimento": "Nodo di comune: distanza stradale fra località pubblicata dal medesimo servizio; non distanza fra numeri civici effettivi",
+      "indirizzo_azienda": null
+    },
+    {
+      "id": "C4",
+      "comune": "Cormano",
+      "provincia": "MI",
+      "tipologia": "Cliente del caso applicativo",
+      "kg": 170,
+      "descrizione": "Destinazione ipotetica di un piccolo esercizio alimentare.",
+      "riferimento": "Nodo di comune: distanza stradale fra località pubblicata dal medesimo servizio; non distanza fra numeri civici effettivi",
+      "indirizzo_azienda": null
+    },
+    {
+      "id": "C5",
+      "comune": "Paderno Dugnano",
+      "provincia": "MI",
+      "tipologia": "Cliente del caso applicativo",
+      "kg": 160,
+      "descrizione": "Destinazione ipotetica di un esercizio professionale del settore alimentare.",
+      "riferimento": "Nodo di comune: distanza stradale fra località pubblicata dal medesimo servizio; non distanza fra numeri civici effettivi",
+      "indirizzo_azienda": null
+    }
+  ],
+  "ordine_nodi": [
+    "D0",
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "matrice_distanze_km": [
+    [
+      0,
+      5.2,
+      2.5,
+      2.4,
+      3.1,
+      3.7
+    ],
+    [
+      5.1,
+      0,
+      4.8,
+      3.8,
+      7.2,
+      8.6
+    ],
+    [
+      3.0,
+      4.3,
+      0,
+      5.1,
+      5.8,
+      5.8
+    ],
+    [
+      1.9,
+      3.7,
+      3.9,
+      0,
+      4.0,
+      5.4
+    ],
+    [
+      3.3,
+      7.4,
+      5.4,
+      4.3,
+      0,
+      3.5
+    ],
+    [
+      3.2,
+      8.4,
+      5.8,
+      5.6,
+      4.4,
+      0
+    ]
+  ],
+  "qualita_distanze": {
+    "stato": "30 tratte stradali direzionali, consultate sullo stesso servizio online Rome2Rio",
+    "criterio_geografico": "comune a comune; tratta taxi (su strada) fra località; nodi territoriali, non indirizzi effettivi dei negozi",
+    "precisione_km": "distanze in km pubblicate dal servizio (un decimale); nessuna misura al metro",
+    "simmetria": "non imposta; entrambi i versi raccolti separatamente",
+    "limite": "la distanza fra sede esatta di via Zucchi 39/G e ciascun singolo negozio è diversa dalle tratte fra comuni; nessuna affermazione di rilievo Google Maps",
+    "fonte_puntuale": "dati/fonti_distanze_direzionali.csv",
+    "data_consultazione": "2026-12-12",
+    "metodo": "Rome2Rio, opzione taxi, stessa modalità per tutti gli archi; link per ciascuna coppia direzionale"
+  },
+  "scenari_veicoli": {
+    "scenario_A": {
+      "numero_veicoli": 1,
+      "capacita_kg_per_veicolo": 900,
+      "noleggio_euro_giorno_per_veicolo": 105.0,
+      "costo_euro_km": 0.69,
+      "costo_autista_euro_ora": 18.4,
+      "descrizione": "Un furgone a cassone per prodotti alimentari confezionati"
+    },
+    "scenario_B": {
+      "numero_veicoli": 2,
+      "capacita_kg_per_veicolo": 450,
+      "noleggio_euro_giorno_per_veicolo": 58.0,
+      "costo_euro_km": 0.52,
+      "costo_autista_euro_ora": 18.4,
+      "descrizione": "Due furgoni leggeri identici per prodotti alimentari confezionati"
+    }
+  },
+  "parametri_operativi": {
+    "velocita_media_km_h": 26.0,
+    "minuti_scarico_per_cliente": 12,
+    "minuti_carico_deposito_per_veicolo": 20,
+    "mezzo_trasporto": "furgoni commerciali per alimenti confezionati",
+    "valuta": "EUR",
+    "iva": "esclusa",
+    "pedaggi": "esclusi, non previsti nel modello base",
+    "costo_chilometrico": "include carburante, manutenzione e usura: ipotesi del caso",
+    "giornata_tipo": "un giro mattutino; ogni mezzo inizia e termina al deposito"
+  },
+  "vincoli": {
+    "un_cliente_esattamente_una_volta": true,
+    "percorsi_iniziano_e_terminano_al_deposito": true,
+    "domanda_kg_totale": 780,
+    "limiti_capacita_kg": {
+      "scenario_A": 900,
+      "scenario_B": 450
+    },
+    "tutti_due_veicoli_utilizzati_scenario_B": true
+  },
+  "esempio_partizione_ammissibile_due_veicoli": {
+    "mezzo_1": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "carico_1_kg": 450,
+    "mezzo_2": [
+      "C4",
+      "C5"
+    ],
+    "carico_2_kg": 330
+  },
+  "prossimo_step": "Ricerca esaustiva e verifica economica con nuova istanza",
+  "contesto_traccia": "L’impresa reale ha sede a Cusano Milanino; il docente ha autorizzato una sede fuori dal comune di residenza dello studente. Clienti del caso simulati."
+}

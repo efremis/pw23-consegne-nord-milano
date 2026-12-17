@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" role="img" aria-label="sensibilita_costo_km_A.svg">
+<rect width="940" height="470" fill="white"/>
+<line x1="90" y1="387.0" x2="908" y2="387.0" stroke="#e1e7ec" stroke-width="1"/>
+<text x="78" y="391.0" font-size="12" text-anchor="end" fill="#344054">145</text>
+<line x1="90" y1="318.6" x2="908" y2="318.6" stroke="#e1e7ec" stroke-width="1"/>
+<text x="78" y="322.6" font-size="12" text-anchor="end" fill="#344054">154</text>
+<line x1="90" y1="250.2" x2="908" y2="250.2" stroke="#e1e7ec" stroke-width="1"/>
+<text x="78" y="254.2" font-size="12" text-anchor="end" fill="#344054">163</text>
+<line x1="90" y1="181.8" x2="908" y2="181.8" stroke="#e1e7ec" stroke-width="1"/>
+<text x="78" y="185.8" font-size="12" text-anchor="end" fill="#344054">173</text>
+<line x1="90" y1="113.4" x2="908" y2="113.4" stroke="#e1e7ec" stroke-width="1"/>
+<text x="78" y="117.4" font-size="12" text-anchor="end" fill="#344054">182</text>
+<line x1="90" y1="45.0" x2="908" y2="45.0" stroke="#e1e7ec" stroke-width="1"/>
+<text x="78" y="49.0" font-size="12" text-anchor="end" fill="#344054">191</text>
+<text x="90.0" y="410" text-anchor="middle" font-size="12" fill="#344054">0.40</text>
+<text x="253.6" y="410" text-anchor="middle" font-size="12" fill="#344054">0.68</text>
+<text x="417.2" y="410" text-anchor="middle" font-size="12" fill="#344054">0.96</text>
+<text x="580.8" y="410" text-anchor="middle" font-size="12" fill="#344054">1.24</text>
+<text x="744.4" y="410" text-anchor="middle" font-size="12" fill="#344054">1.52</text>
+<text x="908.0" y="410" text-anchor="middle" font-size="12" fill="#344054">1.80</text>
+<polyline points="90.0,327.3 119.2,319.3 148.4,311.4 177.6,303.4 206.9,295.5 236.1,287.5 265.3,279.6 294.5,271.6 323.7,263.7 352.9,255.7 382.1,247.8 411.4,239.8 440.6,231.9 469.8,223.9 499.0,216.0 528.2,208.1 557.4,200.1 586.6,192.2 615.9,184.2 645.1,176.3 674.3,168.3 703.5,160.4 732.7,152.4 761.9,144.5 791.1,136.5 820.4,128.6 849.6,120.6 878.8,112.7 908.0,104.7" fill="none" stroke="#087e8b" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="580" y="18" width="12" height="12" fill="#087e8b"/><text x="598" y="29" font-size="14" fill="#182c40">A - un furgone</text>
+<polyline points="90.0,171.2 119.2,171.2 148.4,171.2 177.6,171.2 206.9,171.2 236.1,171.2 265.3,171.2 294.5,171.2 323.7,171.2 352.9,171.2 382.1,171.2 411.4,171.2 440.6,171.2 469.8,171.2 499.0,171.2 528.2,171.2 557.4,171.2 586.6,171.2 615.9,171.2 645.1,171.2 674.3,171.2 703.5,171.2 732.7,171.2 761.9,171.2 791.1,171.2 820.4,171.2 849.6,171.2 878.8,171.2 908.0,171.2" fill="none" stroke="#c76233" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="755" y="18" width="12" height="12" fill="#c76233"/><text x="773" y="29" font-size="14" fill="#182c40">B - due furgoni</text>
+<line x1="663.8" y1="45" x2="663.8" y2="387" stroke="#48576b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="670.8" y="63" font-size="12" fill="#344054">Pareggio: 1.382</text>
+<text x="470.0" y="452" text-anchor="middle" font-size="15" fill="#182c40">Costo km furgone A (EUR/km)</text>
+<text transform="translate(24 235.0) rotate(-90)" text-anchor="middle" font-size="15" fill="#182c40">Costo giornaliero (EUR)</text>
+</svg>
